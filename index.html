@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>مهمة الفضاء 3D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="menu" class="panel">
+  <h1>🚀 مهمة الفضاء 3D</h1>
+  <p>لعبة مهام وخداع في محطة فضائية</p>
+  <input id="playerName" maxlength="16" placeholder="اسم اللاعب" value="لاعب">
+  <div class="row">
+    <button id="createRoom">إنشاء غرفة</button>
+    <button id="joinRoom">دخول برمز</button>
+  </div>
+  <input id="roomCode" maxlength="6" placeholder="رمز الغرفة" autocomplete="off">
+  <p id="roomInfo">يمكنك تجربة اللعب الفردي مع شخصيات آلية.</p>
+  <button id="soloStart" class="secondary">العب الآن ضد شخصيات آلية</button>
+  <small>حتى 12 لاعباً في الغرفة عند إعداد خدمة اللعب الجماعي.</small>
+</div>
+<div id="hud" hidden>
+  <div class="topbar">
+    <span id="roomLabel">الغرفة: —</span>
+    <span id="roleLabel">الدور: عضو طاقم</span>
+    <span id="taskLabel">المهام: 0/3</span>
+  </div>
+  <div id="notice">استكشف المحطة وأنجز المهام.</div>
+  <div class="controls">
+    <div class="move">
+      <button data-move="forward">▲</button>
+      <div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div>
+    </div>
+    <div class="actions">
+      <button id="useBtn">استخدم</button>
+      <button id="reportBtn">اجتماع</button>
+    </div>
+  </div>
+  <div class="help">WASD أو الأسهم للحركة • حرّك الماوس للنظر • الجوال: أزرار الحركة</div>
+</div>
+<canvas id="game"></canvas>
+<script type="module" src="game.js"></script>
+</body>
+</html>
